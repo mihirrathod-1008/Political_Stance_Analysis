@@ -1,0 +1,6 @@
+streamlit
+torch
+transformers
+snscrape @ git+https://github.com/JustAnotherArchivist/snscrape.git@master
+pandas
+scikit-learn
